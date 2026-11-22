@@ -29,3 +29,28 @@ h1, h3{
 nav ul li a{
     color: hotpink;
 }
+
+p + h3 {
+    text-decoration: underline;
+}
+
+.upvote + button {
+    background-color: cornflowerblue;
+    color: white;
+}
+
+div > input {
+    background-color: darksalmon;
+}
+
+input[type="text"] {
+    color: lightblue;
+}
+
+input[type="password"] {
+    color: lightgreen;
+}
+
+input[type] {
+   background-color: ghostwhite;
+}
